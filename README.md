@@ -14,9 +14,21 @@
 
 ## ✦ About Me
 
-I'm a final-year **Computer Science and Engineering** student at Er. Perumal Manimekalai College of Engineering (2027 batch, **8.77 CGPA**).
+I'm a final-year **Computer Science and Engineering** student at Er. Perumal Manimekalai College of Engineering (2027 batch, **8.77 CGPA**), based in **Hosur, Tamil Nadu**.
 
-I turn ideas into secure, well-tested **Spring Boot** applications, from a Tamil-first assistant for farmers to a real-time phishing detector.
+I enjoy backend development: taking a real problem and turning it into a secure, well-tested **Spring Boot** application that people can actually use. My work ranges from a Tamil-first assistant that helps farmers by voice, text or crop photo, to a real-time system that detects phishing links.
+
+**⚙️ What I build**
+
+- 🔌 **REST APIs** with Spring Boot, secured with Spring Security
+- 🤖 **Smart integrations** that connect WhatsApp and Telegram bots, ML models and LLMs
+- ⚡ **Real-time features** such as live dashboard alerts with WebSocket/STOMP
+- ☁️ **Cloud-ready services** using AWS, Docker and CI/CD
+- 🧪 **Reliable code** backed by tests, timeouts, retries and fallbacks
+
+**🎯 What I'm looking for**
+
+Java backend developer roles and internships where I can build useful products, learn from experienced engineers and grow as a developer.
 
 ## 🏆 Highlights
 
