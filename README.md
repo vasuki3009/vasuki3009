@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://vasukidasappa.in"><img src="landing-v2.svg" width="100%" alt="Vasuki Dasappa, Java Backend Developer. Building backend systems that hold up. Enter portfolio." /></a>
+<img src="hero.svg" width="100%" alt="Java Backend Developer. Building backend systems that hold up." />
 
 <p>
-<a href="https://www.linkedin.com/in/vasuki-dasappa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-<a href="https://vasukidasappa.in"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge" alt="Visit my portfolio" /></a>
-<img src="https://img.shields.io/badge/Open%20to-Java%20Developer%20roles-F59E0B?style=for-the-badge" alt="Open to Java Developer roles" />
+<a href="https://www.linkedin.com/in/vasuki-dasappa"><img src="btn-linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>&nbsp;
+<a href="https://vasukidasappa.in"><img src="btn-portfolio.svg" height="44" alt="View my portfolio" /></a>&nbsp;
+<img src="btn-open.svg" height="44" alt="Open to Java Developer roles" />
 </p>
 
 </div>
@@ -14,7 +14,7 @@
 
 ## ✦ About Me
 
-I'm **Vasuki Dasappa**, a final-year **Computer Science and Engineering** student at Er. Perumal Manimekalai College of Engineering (2027 batch, **8.77 CGPA**).
+I'm a final-year **Computer Science and Engineering** student at Er. Perumal Manimekalai College of Engineering (2027 batch, **8.77 CGPA**).
 
 I turn ideas into secure, well-tested **Spring Boot** applications, from a Tamil-first assistant for farmers to a real-time phishing detector.
 
