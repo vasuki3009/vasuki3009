@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://vasukidasappa.in"><img src="landing.svg" width="100%" alt="Vasuki Dasappa, Java Backend Developer. Building backend systems that hold up. Enter portfolio." /></a>
+<a href="https://vasukidasappa.in"><img src="landing-v2.svg" width="100%" alt="Vasuki Dasappa, Java Backend Developer. Building backend systems that hold up. Enter portfolio." /></a>
 
 <p>
 <a href="https://www.linkedin.com/in/vasuki-dasappa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
