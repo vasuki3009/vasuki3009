@@ -13,17 +13,61 @@
 
 ## 👩‍💻 About Me
 
-I build backend applications with **Java and Spring Boot**. My main project, **GramSetu**, helps farmers get advice in Tamil by voice, text or crop photo.
+```java
+public class VasukiDasappa {
+    String role       = "Java Backend Developer";
+    String education  = "Final-year CSE, 2027 batch";
+    String building   = "GramSetu, a Tamil-first AI assistant for farmers";
+    String[] stack    = {"Java", "Spring Boot", "MySQL", "PostgreSQL"};
+    boolean openToWork = true;   // backend roles and internships
+}
+```
 
-- 🎓 Final-year CSE, 2027 batch
-- 🏆 Finalist, Top 100 of 900+ entries, TNWISE 2025 Hackathon
-- 🎯 Open to Java backend roles and internships
-
-## 🛠️ Tech Stack
+## 🏆 Highlights
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,aws,docker,react,ts,tailwind,vite,git&perline=6" alt="Java, Spring, Maven, MySQL, PostgreSQL, AWS, Docker, React, TypeScript, Tailwind, Vite, Git" />
+
+| 🥇 Top 100 | 🧪 350+ | 🗣️ 4 | 📱 2 |
+|:---:|:---:|:---:|:---:|
+| of 900+ entries<br/>TNWISE 2025 | backend tests<br/>in GramSetu | Tamil dialects<br/>supported | ways to use it<br/>Web and WhatsApp |
+
 </div>
+
+## 💻 Tech Stack
+
+**☕ Backend**<br/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Spring%20Security-2E7D32?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
+<img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="JPA" />
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
+<img src="https://img.shields.io/badge/JWT-111111?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+
+**🗄️ Databases**<br/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+
+**🎨 Frontend**<br/>
+<img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+
+**☁️ Cloud and Tools**<br/>
+<img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge" alt="AWS EC2" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/Render-5A45FF?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+
+**🤖 AI and Messaging**<br/>
+<img src="https://img.shields.io/badge/Gemini-7C3AED?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
+<img src="https://img.shields.io/badge/Sarvam%20AI-DB2777?style=for-the-badge" alt="Sarvam AI" />
+<img src="https://img.shields.io/badge/Twilio%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Twilio WhatsApp" />
 
 ## 🌾 Spotlight: GramSetu
 
@@ -31,7 +75,7 @@ A Tamil-first AI assistant for farmers, on the web and on WhatsApp.
 
 - Answers in regional dialects: Kongu, Madurai, Nellai and Chennai
 - Falls back to other AI models when Gemini is busy
-- Backed by 350+ tests
+- Backed by 350+ backend tests
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/vasuki3009/gramsetu-ai/main/docs/screenshots/ask-tamil.png" width="62%" alt="Asking a question in Tamil in the GramSetu web app" />
