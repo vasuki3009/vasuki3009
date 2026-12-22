@@ -18,7 +18,7 @@ public class VasukiDasappa {
     String role       = "Java Backend Developer";
     String education  = "Final-year CSE, 2027 batch";
     String building   = "GramSetu, a Tamil-first AI assistant for farmers";
-    String[] stack    = {"Java", "Spring Boot", "MySQL", "PostgreSQL"};
+    String[] stack    = {"Java", "Spring Boot", "MySQL", "AWS", "Docker"};
     boolean openToWork = true;   // backend roles and internships
 }
 ```
@@ -35,39 +35,47 @@ public class VasukiDasappa {
 
 ## 💻 Tech Stack
 
-**☕ Backend**<br/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+**☕ Programming Language**<br/>
+<img src="https://img.shields.io/badge/Java%20%28Core%20and%20OOP%29-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java (Core and OOP)" />
+
+**🧠 CS Fundamentals**<br/>
+<img src="https://img.shields.io/badge/Data%20Structures-334155?style=for-the-badge" alt="Data Structures" />
+<img src="https://img.shields.io/badge/Algorithms-475569?style=for-the-badge" alt="Algorithms" />
+<img src="https://img.shields.io/badge/DBMS-64748B?style=for-the-badge" alt="DBMS" />
+
+**⚙️ Backend**<br/>
+<img src="https://img.shields.io/badge/Spring%20Boot%203.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3.2" />
 <img src="https://img.shields.io/badge/Spring%20Security-2E7D32?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
-<img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="JPA" />
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
-<img src="https://img.shields.io/badge/JWT-111111?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/RESTful%20API%20Design-0F766E?style=for-the-badge" alt="RESTful API Design" />
+<img src="https://img.shields.io/badge/WebSocket%20%2F%20STOMP-1D4ED8?style=for-the-badge" alt="WebSocket / STOMP" />
 
-**🗄️ Databases**<br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-
-**🎨 Frontend**<br/>
-<img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-
-**☁️ Cloud and Tools**<br/>
+**☁️ Cloud and DevOps**<br/>
 <img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge" alt="AWS EC2" />
+<img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge" alt="AWS S3" />
+<img src="https://img.shields.io/badge/AWS%20VPC-8C4FFF?style=for-the-badge" alt="AWS VPC" />
+<img src="https://img.shields.io/badge/AWS%20Lambda-D45B07?style=for-the-badge" alt="AWS Lambda" />
+<img src="https://img.shields.io/badge/CloudFormation-C7131F?style=for-the-badge" alt="CloudFormation" />
+<img src="https://img.shields.io/badge/CloudWatch-E7157B?style=for-the-badge" alt="CloudWatch" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
+
+**🗄️ Database**<br/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+
+**🤖 AI and LLM**<br/>
+<img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge" alt="Groq API" />
+<img src="https://img.shields.io/badge/Google%20Gemini-7C3AED?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+<img src="https://img.shields.io/badge/Sarvam%20AI-DB2777?style=for-the-badge" alt="Sarvam AI" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-9333EA?style=for-the-badge" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/LLM%20Embeddings-6D28D9?style=for-the-badge" alt="LLM Embeddings" />
+
+**🔧 APIs and Tools**<br/>
+<img src="https://img.shields.io/badge/Twilio%20API-F22F46?style=for-the-badge" alt="Twilio API" />
+<img src="https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot API" />
+<img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="VS Code" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Render-5A45FF?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-
-**🤖 AI and Messaging**<br/>
-<img src="https://img.shields.io/badge/Gemini-7C3AED?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
-<img src="https://img.shields.io/badge/Sarvam%20AI-DB2777?style=for-the-badge" alt="Sarvam AI" />
-<img src="https://img.shields.io/badge/Twilio%20WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Twilio WhatsApp" />
 
 ## 🌾 Spotlight: GramSetu
 
