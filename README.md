@@ -16,6 +16,3 @@ I build backend-focused web apps with **Java and Spring Boot**, with React on th
 | [**Harmony CRM**](https://github.com/vasuki3009/harmony-crm) | Sales CRM with lead pipeline, tasks, attendance and role-based access | Spring Security (JWT), React, PostgreSQL |
 | [**Todo REST API**](https://github.com/vasuki3009/todo-restapi) | CRUD API with validation and layered design | Spring Boot, JPA, MySQL |
 
-## 📊 GitHub Activity
-
-<img src="https://streak-stats.demolab.com?user=vasuki3009&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
