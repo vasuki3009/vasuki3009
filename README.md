@@ -35,47 +35,17 @@ public class VasukiDasappa {
 
 ## 💻 Tech Stack
 
-**☕ Programming Language**<br/>
-<img src="https://img.shields.io/badge/Java%20%28Core%20and%20OOP%29-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java (Core and OOP)" />
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,aws,docker,githubactions,git,github,idea,vscode&perline=5" alt="Java, Spring, MySQL, AWS, Docker, CI/CD, Git, GitHub, IntelliJ IDEA, VS Code" />
+</div>
 
-**🧠 CS Fundamentals**<br/>
-<img src="https://img.shields.io/badge/Data%20Structures-334155?style=for-the-badge" alt="Data Structures" />
-<img src="https://img.shields.io/badge/Algorithms-475569?style=for-the-badge" alt="Algorithms" />
-<img src="https://img.shields.io/badge/DBMS-64748B?style=for-the-badge" alt="DBMS" />
-
-**⚙️ Backend**<br/>
-<img src="https://img.shields.io/badge/Spring%20Boot%203.2-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3.2" />
-<img src="https://img.shields.io/badge/Spring%20Security-2E7D32?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security" />
-<img src="https://img.shields.io/badge/RESTful%20API%20Design-0F766E?style=for-the-badge" alt="RESTful API Design" />
-<img src="https://img.shields.io/badge/WebSocket%20%2F%20STOMP-1D4ED8?style=for-the-badge" alt="WebSocket / STOMP" />
-
-**☁️ Cloud and DevOps**<br/>
-<img src="https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge" alt="AWS EC2" />
-<img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge" alt="AWS S3" />
-<img src="https://img.shields.io/badge/AWS%20VPC-8C4FFF?style=for-the-badge" alt="AWS VPC" />
-<img src="https://img.shields.io/badge/AWS%20Lambda-D45B07?style=for-the-badge" alt="AWS Lambda" />
-<img src="https://img.shields.io/badge/CloudFormation-C7131F?style=for-the-badge" alt="CloudFormation" />
-<img src="https://img.shields.io/badge/CloudWatch-E7157B?style=for-the-badge" alt="CloudWatch" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
-
-**🗄️ Database**<br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-
-**🤖 AI and LLM**<br/>
-<img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge" alt="Groq API" />
-<img src="https://img.shields.io/badge/Google%20Gemini-7C3AED?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-<img src="https://img.shields.io/badge/Sarvam%20AI-DB2777?style=for-the-badge" alt="Sarvam AI" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-9333EA?style=for-the-badge" alt="Prompt Engineering" />
-<img src="https://img.shields.io/badge/LLM%20Embeddings-6D28D9?style=for-the-badge" alt="LLM Embeddings" />
-
-**🔧 APIs and Tools**<br/>
-<img src="https://img.shields.io/badge/Twilio%20API-F22F46?style=for-the-badge" alt="Twilio API" />
-<img src="https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot API" />
-<img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="VS Code" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+- ☕ **Programming:** Java (Core and OOP)
+- 🧠 **CS Fundamentals:** Data Structures, Algorithms, DBMS
+- ⚙️ **Backend:** Spring Boot 3.2, Spring Security, RESTful API Design, WebSocket/STOMP
+- ☁️ **Cloud and DevOps:** AWS (EC2, S3, VPC, Lambda, CloudFormation, CloudWatch), Docker, CI/CD
+- 🗄️ **Database:** MySQL
+- 🤖 **AI and LLM:** Groq API, Google Gemini, Sarvam AI, Prompt Engineering, LLM Embeddings
+- 🔧 **APIs and Tools:** Twilio API, Telegram Bot API, IntelliJ IDEA, VS Code, Git/GitHub
 
 ## 🌾 Spotlight: GramSetu
 
