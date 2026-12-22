@@ -1,74 +1,97 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,50:1d4ed8,100:7c3aed&height=220&section=header&text=Vasuki%20Dasappa&fontSize=54&fontColor=ffffff&desc=Java%20Backend%20Developer&descSize=20&descAlignY=62&fontAlignY=40&animation=fadeIn" width="100%" alt="Vasuki Dasappa, Java Backend Developer" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot+%7C+REST+APIs;Final-year+CSE%2C+2027+batch;Building+GramSetu+for+farmers" alt="Java, Spring Boot, REST APIs. Final-year CSE, 2027 batch" />
+<img src="banner.svg" width="100%" alt="Vasuki Dasappa, Java Backend Developer" />
 
 <p>
-<img src="https://img.shields.io/badge/TNWISE_2025-Finalist_Top_100-f59e0b?style=for-the-badge" alt="TNWISE 2025 Hackathon finalist, Top 100" />
-<img src="https://img.shields.io/badge/Open_to-Java_backend_roles-0f766e?style=for-the-badge" alt="Open to Java backend roles and internships" />
+<a href="https://www.linkedin.com/in/vasuki-dasappa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+<a href="https://vasukidasappa.in"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge" alt="Visit my portfolio" /></a>
+<img src="https://img.shields.io/badge/Open%20to-Java%20Developer%20roles-F59E0B?style=for-the-badge" alt="Open to Java Developer roles" />
 </p>
 
 </div>
 
-## 👩‍💻 About Me
+---
 
-```java
-public class VasukiDasappa {
-    String role       = "Java Backend Developer";
-    String education  = "Final-year CSE, 2027 batch";
-    String building   = "GramSetu, a Tamil-first AI assistant for farmers";
-    String[] stack    = {"Java", "Spring Boot", "MySQL", "AWS", "Docker"};
-    boolean openToWork = true;   // backend roles and internships
-}
-```
+## ✦ About Me
+
+I'm **Vasuki Dasappa**, a final-year **Computer Science and Engineering** student at Er. Perumal Manimekalai College of Engineering (2027 batch, **8.77 CGPA**).
+
+I turn ideas into secure, well-tested **Spring Boot** applications, from a Tamil-first assistant for farmers to a real-time phishing detector.
 
 ## 🏆 Highlights
 
 <div align="center">
 
-| 🥇 Top 100 | 🧪 350+ | 🗣️ 4 | 📱 2 |
+| 🥈 2nd Prize | 🏅 Top 100 | 🧩 140+ | 🧪 350+ |
 |:---:|:---:|:---:|:---:|
-| of 900+ entries<br/>TNWISE 2025 | backend tests<br/>in GramSetu | Tamil dialects<br/>supported | ways to use it<br/>Web and WhatsApp |
+| AIxora '26<br/>50+ teams | TNWISE 2025<br/>900+ entries | LeetCode problems<br/>solved in Java | backend tests<br/>in GramSetu |
 
 </div>
 
-## 💻 Tech Stack
+## 🛠️ Tech Stack
+
+**Languages and Backend**
+
+<img src="https://skillicons.dev/icons?i=java,spring" alt="Java and Spring" />
+
+`Java (Core and OOP)` `Spring Boot 3.2` `Spring Security` `RESTful API Design` `WebSocket/STOMP`
+
+**Cloud, DevOps and Database**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,mysql" alt="AWS, Docker, CI/CD, MySQL" />
+
+`EC2` `S3` `VPC` `Lambda` `CloudFormation` `CloudWatch` `Docker` `CI/CD` `MySQL`
+
+**AI and LLM**
+
+`Groq API` `Google Gemini` `Sarvam AI` `Prompt Engineering` `LLM Embeddings`
+
+**APIs and Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=idea,vscode,git,github" alt="IntelliJ IDEA, VS Code, Git, GitHub" />
+
+`Twilio API` `Telegram Bot API` `Git/GitHub`
+
+**Foundations**
+
+`Data Structures` `Algorithms` `DBMS`
+
+## 📂 Featured Projects
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,mysql,aws,docker,githubactions,git,github,idea,vscode&perline=5" alt="Java, Spring, MySQL, AWS, Docker, CI/CD, Git, GitHub, IntelliJ IDEA, VS Code" />
+<a href="https://github.com/vasuki3009/gramsetu-ai"><img src="card-gramsetu.svg" width="48%" alt="GramSetu, AI farming assistant" /></a>
+<a href="https://linkguard-landing.vercel.app"><img src="card-linkguard.svg" width="48%" alt="LinkGuard, phishing detection" /></a>
 </div>
 
-- ☕ **Programming:** Java (Core and OOP)
-- 🧠 **CS Fundamentals:** Data Structures, Algorithms, DBMS
-- ⚙️ **Backend:** Spring Boot 3.2, Spring Security, RESTful API Design, WebSocket/STOMP
-- ☁️ **Cloud and DevOps:** AWS (EC2, S3, VPC, Lambda, CloudFormation, CloudWatch), Docker, CI/CD
-- 🗄️ **Database:** MySQL
-- 🤖 **AI and LLM:** Groq API, Google Gemini, Sarvam AI, Prompt Engineering, LLM Embeddings
-- 🔧 **APIs and Tools:** Twilio API, Telegram Bot API, IntelliJ IDEA, VS Code, Git/GitHub
+<details>
+<summary><b>✦ GramSetu: features and technical highlights</b></summary>
 
-## 🌾 Spotlight: GramSetu
+- Voice and text questions, government scheme guidance and crop-photo checks
+- Timeouts, retries and fallback models when a model is busy
+- Says "not sure" instead of guessing on crop photos
+- Twilio signature validation and rate limiting
 
-A Tamil-first AI assistant for farmers, on the web and on WhatsApp.
+[Live demo](https://gramsetu-livid.vercel.app) · [Source code](https://github.com/vasuki3009/gramsetu-ai) · <sub>Free backend plan, so the first request may be slow.</sub>
+</details>
 
-- Answers in regional dialects: Kongu, Madurai, Nellai and Chennai
-- Falls back to other AI models when Gemini is busy
-- Backed by 350+ backend tests
+<details>
+<summary><b>✦ LinkGuard: features and technical highlights</b></summary>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/vasuki3009/gramsetu-ai/main/docs/screenshots/ask-tamil.png" width="62%" alt="Asking a question in Tamil in the GramSetu web app" />
-<img src="https://raw.githubusercontent.com/vasuki3009/gramsetu-ai/main/docs/screenshots/whatsapp-chat.png" width="31%" alt="GramSetu replying on WhatsApp with Tamil text and audio" />
+- Rule engine combined with a calibrated Random Forest classifier
+- Spring Boot REST endpoints with per-user rate limiting
+- Live dashboard with WebSocket/STOMP alerts
+- Safe redirect tracing and a phishing domain blocklist
 
-**[Live demo](https://gramsetu-livid.vercel.app)** · **[Source code](https://github.com/vasuki3009/gramsetu-ai)**
+[Website](https://linkguard-landing.vercel.app)
+</details>
 
-<sub>The demo runs on a free backend plan, so the first request may be slow.</sub>
-</div>
+**More on GitHub:** [Harmony CRM](https://github.com/vasuki3009/harmony-crm) · [Todo REST API](https://github.com/vasuki3009/todo-restapi)
 
-## 🚀 More Projects
+## 💼 Experience
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**Harmony CRM**](https://github.com/vasuki3009/harmony-crm) | Sales CRM with lead pipeline, tasks, attendance and role-based access | Spring Security (JWT), React, PostgreSQL |
-| [**Todo REST API**](https://github.com/vasuki3009/todo-restapi) | REST API for managing todos, with validation and layered design | Spring Boot, JPA, MySQL |
+**Technology and Digital Transformation Intern**, Mandava Science Foundation (Dec 2025 to Jan 2026)<br/>
+Azure DevOps Boards, Agile/Scrum, LLM embeddings and prompt engineering.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1d4ed8,100:0f766e&height=100&section=footer" width="100%" alt="" />
+## 📜 Certifications
+
+AWS Academy Graduate, Cloud Architecting (2026) · Full Stack Development Training (Java), Pumo Tech Solutions
