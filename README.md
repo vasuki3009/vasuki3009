@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Vasuki Dasappa, Java Backend Developer" />
+<img src="banner-v2.svg" width="100%" alt="Vasuki Dasappa, Java Backend Developer" />
 
 <p>
 <a href="https://www.linkedin.com/in/vasuki-dasappa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
@@ -59,8 +59,8 @@ I turn ideas into secure, well-tested **Spring Boot** applications, from a Tamil
 ## 📂 Featured Projects
 
 <div align="center">
-<a href="https://github.com/vasuki3009/gramsetu-ai"><img src="card-gramsetu.svg" width="48%" alt="GramSetu, AI farming assistant" /></a>
-<a href="https://linkguard-landing.vercel.app"><img src="card-linkguard.svg" width="48%" alt="LinkGuard, phishing detection" /></a>
+<a href="https://github.com/vasuki3009/gramsetu-ai"><img src="card-gramsetu-v2.svg" width="48%" alt="GramSetu, AI farming assistant" /></a>
+<a href="https://linkguard-landing.vercel.app"><img src="card-linkguard-v2.svg" width="48%" alt="LinkGuard, phishing detection" /></a>
 </div>
 
 <details>
