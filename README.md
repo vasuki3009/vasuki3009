@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="hero.svg" width="100%" alt="Java Backend Developer. Building backend systems that hold up." />
+<img src="hero-v2.svg" width="100%" alt="Java Backend Developer. Building backend systems that hold up." />
 
 <p>
-<a href="https://www.linkedin.com/in/vasuki-dasappa"><img src="btn-linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>&nbsp;
-<a href="https://vasukidasappa.in"><img src="btn-portfolio.svg" height="44" alt="View my portfolio" /></a>&nbsp;
-<img src="btn-open.svg" height="44" alt="Open to Java Developer roles" />
+<a href="https://www.linkedin.com/in/vasuki-dasappa"><img src="btn-linkedin.svg" height="36" alt="Connect on LinkedIn" /></a>&nbsp;
+<a href="https://vasukidasappa.in"><img src="btn-portfolio.svg" height="36" alt="View my portfolio" /></a>&nbsp;
+<img src="btn-open.svg" height="36" alt="Open to Java Developer roles" />
 </p>
 
 </div>
